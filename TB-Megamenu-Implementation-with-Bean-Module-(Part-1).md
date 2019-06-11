@@ -6,3 +6,5 @@ This is where TB mega menu comes in to save the world!
 The TB mega menu gives the user an option for a completely configurable approach in terms of building a menu from scratch. Today we are going to discuss this implementation over Drupal 7. It allows the user to create a mega menu with images, text, video, using a block.
 There is one dependency though that these things can be inserted via a block.
 The installation and implementation are pretty straight forward but there are certain hairpins that can be the cause of a car crash if not carefully configured.
+
+[Read more](https://www.innoraft.com/blogs/tb-megamenu-implementation-bean-module-part-1)
