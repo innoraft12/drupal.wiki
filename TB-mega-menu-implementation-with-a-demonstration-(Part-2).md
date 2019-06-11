@@ -49,3 +49,6 @@ Parent 3
     -Child (2)
 
     -Child (3)
+
+[Read more](https://www.innoraft.com/blogs/tb-mega-menu-implementation-demonstration-part-2)
+
